@@ -2,7 +2,7 @@
 #include<stdio.h>
 
 int main(int argc,char **argv){
-    char *path = argc > 1 ? argv[1] : "/home/yuujirou07/vscode_proj/json_perser/jp_test.json";
+    char *path = argc > 1 ? argv[1] : "jp_test.json";
     JP_data *jp_data = JP_create_from_file(path);
 
 
