@@ -21,7 +21,8 @@ int main(int argc,char **argv){
     }
 
 
-    JP_value *search_value = JP_get_value(jp_data,"code");
+    JP_value *search_value = JP_get_value(jp_data,"departments");
+    
     JP_print(search_value,0);
     putchar('\n');
     JP_destroy(jp_data);

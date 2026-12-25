@@ -676,7 +676,6 @@ JP_value *JP_get_value(JP_data *data,const char *key){
 }
 
 
-
 static JP_value *JP_search_value(JP_value *value,const char *key){
     if(value->type == JP_OBJ){
         for(size_t i = 0;i < value->u.object.count;i++){
